@@ -1,1 +1,1 @@
-Welcome to the database wiki!
+[panda](https://github.com/Panda-Lewandowski/DataBase/wiki)
