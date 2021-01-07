@@ -34,3 +34,6 @@
 * ⚠️ - Проблемы (см. ишью)
 * 🌀 - В процессе
 * ❌ - Не готово
+
+
+[Лекции панды](https://github.com/Panda-Lewandowski/DataBase/tree/master/Lectures)
