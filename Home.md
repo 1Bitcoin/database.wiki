@@ -36,4 +36,5 @@
 * ❌ - Не готово
 
 [Лекции панды](https://github.com/1Bitcoin/database/tree/master/Лекции%20Panda-Lewandowski)
+
 [Лекции 2020](https://github.com/1Bitcoin/database/tree/master/Лекции%20и%20Семинары%202020)
