@@ -36,4 +36,4 @@
 * ❌ - Не готово
 
 
-[Лекции панды](https://github.com/Panda-Lewandowski/DataBase/tree/master/Lectures)
+[Лекции панды](https://github.com/1Bitcoin/database/tree/master/Лекции%20Panda-Lewandowski)
